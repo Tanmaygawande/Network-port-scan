@@ -1,0 +1,13 @@
+ip_address,hostname,port,protocol,state,service,version,risk_level,mitigation
+192.168.1.1,router.local,22,tcp,open,ssh,OpenSSH 9.3,Medium,Restrict SSH to LAN admin IP and use key-based authentication
+192.168.1.1,router.local,53,tcp,open,domain,dnsmasq 2.89,Low,Keep DNS listening on internal LAN interface only
+192.168.1.1,router.local,80,tcp,open,http,lighttpd 1.4.69,Medium,Redirect HTTP admin UI to HTTPS (443)
+192.168.1.1,router.local,443,tcp,open,https,lighttpd 1.4.69 (TLSv1.3),Low,Keep router firmware updated and strong admin password enabled
+192.168.1.15,workstation.local,135,tcp,open,msrpc,Microsoft Windows RPC,Medium,Block inbound TCP 135 on untrusted/public networks
+192.168.1.15,workstation.local,139,tcp,open,netbios-ssn,Windows NetBIOS,Medium,Disable NetBIOS over TCP/IP if legacy file sharing is unused
+192.168.1.15,workstation.local,445,tcp,open,microsoft-ds,Windows 11 Pro SMBv3,High,Enforce SMB signing and restrict port 445 via Windows Firewall
+192.168.1.22,media-nas.local,21,tcp,open,ftp,vsftpd 3.0.5,High,Disable plaintext FTP and migrate to SFTP/FTPS
+192.168.1.22,media-nas.local,22,tcp,open,ssh,OpenSSH 9.6p1,Medium,Disable root/password login and use SSH keys
+192.168.1.22,media-nas.local,80,tcp,open,http,nginx 1.24.0,Low,Enable HTTPS and keep nginx patched
+192.168.1.22,media-nas.local,445,tcp,open,microsoft-ds,Samba smbd 4.17,High,Require authentication and disable guest SMB shares
+192.168.1.22,media-nas.local,3306,tcp,open,mysql,MySQL 8.0.36,High,Bind MySQL to localhost (127.0.0.1) unless remote DB access is required

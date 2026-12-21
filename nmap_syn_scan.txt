@@ -1,0 +1,37 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-22 10:14 IST
+Nmap scan report for router.local (192.168.1.1)
+Host is up (0.0021s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT    STATE SERVICE  VERSION
+22/tcp  open  ssh      OpenSSH 9.3 (protocol 2.0)
+53/tcp  open  domain   dnsmasq 2.89
+80/tcp  open  http     lighttpd 1.4.69
+443/tcp open  https    lighttpd 1.4.69 (TLSv1.3)
+MAC Address: A4:2B:8C:11:4F:02 (TP-Link Technologies)
+
+Nmap scan report for workstation.local (192.168.1.15)
+Host is up (0.00042s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE       VERSION
+135/tcp  open  msrpc         Microsoft Windows RPC
+139/tcp  open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp  open  microsoft-ds  Windows 11 Pro SMBv3
+MAC Address: 3C:97:0E:8A:22:19 (Intel Corporate)
+
+Nmap scan report for media-nas.local (192.168.1.22)
+Host is up (0.0038s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 3.0.5
+22/tcp   open  ssh         OpenSSH 9.6p1
+80/tcp   open  http        nginx 1.24.0
+445/tcp  open  microsoft-ds Samba smbd 4.17
+3306/tcp open  mysql       MySQL 8.0.36
+MAC Address: D8:5E:D3:44:91:0B (Raspberry Pi Trading)
+
+Nmap scan report for mobile-device.local (192.168.1.34)
+Host is up (0.014s latency).
+All 1000 scanned ports on mobile-device.local (192.168.1.34) are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap done: 256 IP addresses (4 hosts up) scanned in 18.42 seconds

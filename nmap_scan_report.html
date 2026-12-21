@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nmap Scan Report - 192.168.1.0/24</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 28px; background: #f6f8fa; color: #1f2328; }
+  h1 { color: #0969da; border-bottom: 2px solid #d0d7de; padding-bottom: 8px; }
+  h2 { margin-top: 24px; color: #24292f; }
+  .meta { background: #ffffff; border: 1px solid #d0d7de; padding: 12px 16px; border-radius: 6px; margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 18px; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; }
+  th { background: #24292f; color: #fff; }
+  .open { color: #1a7f37; font-weight: bold; }
+  .high { color: #cf222e; font-weight: bold; }
+  .med { color: #9a6700; font-weight: bold; }
+  .low { color: #0969da; font-weight: bold; }
+</style>
+</head>
+<body>
+  <h1>Nmap TCP SYN Scan Report (192.168.1.0/24)</h1>
+  <div class="meta">
+    <strong>Command:</strong> <code>nmap -sS -sV 192.168.1.0/24 -oN scans/nmap_syn_scan.txt</code><br>
+    <strong>Hosts Discovered:</strong> 4 up out of 256 scanned addresses<br>
+    <strong>Scan Duration:</strong> 18.42 seconds
+  </div>
+
+  <h2>Discovered Hosts &amp; Open Ports</h2>
+  <table>
+    <tr><th>IP Address</th><th>Hostname</th><th>Port / Proto</th><th>State</th><th>Service / Version</th><th>Risk Level</th></tr>
+    <tr><td>192.168.1.1</td><td>router.local</td><td>22/tcp</td><td class="open">open</td><td>OpenSSH 9.3</td><td class="med">Medium</td></tr>
+    <tr><td>192.168.1.1</td><td>router.local</td><td>53/tcp</td><td class="open">open</td><td>dnsmasq 2.89</td><td class="low">Low</td></tr>
+    <tr><td>192.168.1.1</td><td>router.local</td><td>80/tcp</td><td class="open">open</td><td>lighttpd 1.4.69 (HTTP)</td><td class="med">Medium</td></tr>
+    <tr><td>192.168.1.1</td><td>router.local</td><td>443/tcp</td><td class="open">open</td><td>lighttpd 1.4.69 (HTTPS)</td><td class="low">Low</td></tr>
+    <tr><td>192.168.1.15</td><td>workstation.local</td><td>135/tcp</td><td class="open">open</td><td>Microsoft Windows RPC</td><td class="med">Medium</td></tr>
+    <tr><td>192.168.1.15</td><td>workstation.local</td><td>139/tcp</td><td class="open">open</td><td>NetBIOS-SSN</td><td class="med">Medium</td></tr>
+    <tr><td>192.168.1.15</td><td>workstation.local</td><td>445/tcp</td><td class="open">open</td><td>Windows 11 Pro SMBv3</td><td class="high">High</td></tr>
+    <tr><td>192.168.1.22</td><td>media-nas.local</td><td>21/tcp</td><td class="open">open</td><td>vsftpd 3.0.5 (FTP)</td><td class="high">High</td></tr>
+    <tr><td>192.168.1.22</td><td>media-nas.local</td><td>22/tcp</td><td class="open">open</td><td>OpenSSH 9.6p1</td><td class="med">Medium</td></tr>
+    <tr><td>192.168.1.22</td><td>media-nas.local</td><td>80/tcp</td><td class="open">open</td><td>nginx 1.24.0</td><td class="low">Low</td></tr>
+    <tr><td>192.168.1.22</td><td>media-nas.local</td><td>445/tcp</td><td class="open">open</td><td>Samba smbd 4.17</td><td class="high">High</td></tr>
+    <tr><td>192.168.1.22</td><td>media-nas.local</td><td>3306/tcp</td><td class="open">open</td><td>MySQL 8.0.36</td><td class="high">High</td></tr>
+  </table>
+</body>
+</html>
